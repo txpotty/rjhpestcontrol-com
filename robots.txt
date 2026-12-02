@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rjhpestcontrol.com/sitemap.xml
